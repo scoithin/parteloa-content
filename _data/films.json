@@ -2,6 +2,36 @@
   "items": [
     {
       "date": "2026-12-12",
+      "id": "EP02",
+      "slug": "map-the-show",
+      "title": "Map the Show",
+      "market": "New market",
+      "summary": "Four days, every stand, no plan. Hollis comes home with a lot of free pens. Then the Handler maps the show before he lands.",
+      "point": "Parteloa reads the show's whole exhibitor list from the show's own directory, sorts every exhibitor into must see, good to see, maybe and not a fit against your ideal customer, and pins your must sees on the floor map with a walking route. It works where the show's directory can be read.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/9a12ed26-155f-4048-a884-df11d83a9400.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/2011f345-4504-4a46-94c3-47108663c6d2.jpg",
+      "duration": 47,
+      "transcript": [
+        {
+          "who": "Hollis",
+          "text": "Four days. Every stand. I'll just walk it. Got some lovely pens."
+        },
+        {
+          "who": "The Handler",
+          "text": "Rookie mistake. Pulling up the intel. The whole exhibitor list, read before you land. Who to see. Which hall. And the route."
+        },
+        {
+          "who": "Hollis",
+          "text": "Hall three. Right on time."
+        },
+        {
+          "who": "Narrator",
+          "text": "Parteloa reads the show's whole exhibitor list. Sorts every stand against your ideal customer. And pins your must sees on the floor map, with the route. Parteloa. Know your markets. Move first."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
       "id": "EP01",
       "slug": "the-sleeper-cell",
       "title": "The Sleeper Cell",
