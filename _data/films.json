@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-14",
+      "id": "EP03",
+      "slug": "the-hunch",
+      "title": "The Hunch",
+      "market": "New market",
+      "summary": "Hollis picks his next market off a spinning globe. The globe has other ideas.",
+      "point": "The Market Read is 11 questions and a few minutes. It looks at a market from buyer fit to market access and names the one thing standing between you and the revenue. It's free, with no account, just your email for the full read.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/a239d3f0-1d98-47bf-aa92-3a57f4bd5174.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/ac99452b-2aa1-4324-9ecc-50d70edf4cb0.jpg",
+      "duration": 49,
+      "transcript": [
+        {
+          "who": "Hollis",
+          "text": "Next market? I've got a feeling about this one. There. That one."
+        },
+        {
+          "who": "The Handler",
+          "text": "Rookie mistake. Pulling up the intel. Eleven questions. Buyers, competition, access, readiness. And the one thing standing between you and the revenue."
+        },
+        {
+          "who": "Hollis",
+          "text": "Now I know what's in the way."
+        },
+        {
+          "who": "Narrator",
+          "text": "The Market Read. Eleven questions. Six things that decide a market. And the one thing standing between you and the revenue. Parteloa. Know your markets. Move first."
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "id": "EP02",
       "slug": "map-the-show",
