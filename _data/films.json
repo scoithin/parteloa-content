@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-16",
+      "id": "EP04",
+      "slug": "the-stakeout",
+      "title": "The Stakeout",
+      "market": "Flat market",
+      "summary": "Forty one nights in a car park with a pair of binoculars, and Hollis still misses the moment that mattered.",
+      "point": "Put a company, territory or project under watch and Parteloa checks news, filings, registries, tenders and trade press across sources, judges what it finds against your ideal customer, and tells you when something moves.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/8ad04a4a-aee7-4eac-a582-7385b4565d06.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/1f7e1118-c71e-4543-a59d-1511de430716.jpg",
+      "duration": 47,
+      "transcript": [
+        {
+          "who": "Hollis",
+          "text": "Day forty one. Still nothing. What did I miss?"
+        },
+        {
+          "who": "The Handler",
+          "text": "Rookie mistake. Pulling up the intel. Put the company under watch. News, filings, registries, tenders. You'll hear the moment it moves."
+        },
+        {
+          "who": "Hollis",
+          "text": "First in the door."
+        },
+        {
+          "who": "Narrator",
+          "text": "Put a company under watch. News, filings, registries and tenders, checked across sources. You hear when it moves. Parteloa. Know your markets. Move first."
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "id": "EP03",
       "slug": "the-hunch",
