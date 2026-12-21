@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-21",
+      "id": "EP05",
+      "slug": "the-double-agent",
+      "title": "The Double Agent",
+      "market": "Flat market",
+      "summary": "The man on the ground says the market's all covered. Then his yacht leaves the marina.",
+      "point": "Parteloa shows you the markets where your machines are installed and nobody's covering them, and checks every partner against your own standard with the red flags surfaced. Covered isn't the same as worked.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/3b259a3d-13b3-46b1-86cf-a4a3ca827bff.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/3f9d7a56-ff35-43af-81d4-ca3bd44c7004.jpg",
+      "duration": 48,
+      "transcript": [
+        {
+          "who": "Hollis",
+          "text": "My man on the ground says it's all covered. Covered, you said?"
+        },
+        {
+          "who": "The Handler",
+          "text": "Rookie mistake. Pulling up the intel. Check the partner against your own standard. Red flags first. Then see where your machines are installed and nobody's covering them."
+        },
+        {
+          "who": "Hollis",
+          "text": "Now that's coverage."
+        },
+        {
+          "who": "Narrator",
+          "text": "Check the partner against your own standard. See the red flags. And see the markets where your machines are installed and nobody's covering them. Parteloa. Know your markets. Move first."
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "id": "EP04",
       "slug": "the-stakeout",
