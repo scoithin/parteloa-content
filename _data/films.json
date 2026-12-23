@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-23",
+      "id": "EP06",
+      "slug": "the-dead-drop",
+      "title": "The Dead Drop",
+      "market": "Any market",
+      "summary": "Hollis gets his hands on all the intel there is, and it buries him up to his sunglasses.",
+      "point": "The Intel Briefing covers every country, project and company you watch: what happened, why it matters to you and the angle to take, ranked by how much it matters to your ideal customer. Stories that don't change what you sell are screened out, and four outlets on the same story show as one line.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/39bb4117-98d8-463b-abb2-1165d6d014b3.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/485bfc28-e72a-481a-8fe4-6cff0c09e101.jpg",
+      "duration": 46,
+      "transcript": [
+        {
+          "who": "Hollis",
+          "text": "The intel's in. Which one matters?"
+        },
+        {
+          "who": "The Handler",
+          "text": "Rookie mistake. Pulling up the intel. What happened. Why it matters to you. And the angle to take. The noise is screened out."
+        },
+        {
+          "who": "Hollis",
+          "text": "One story. One call."
+        },
+        {
+          "who": "Narrator",
+          "text": "The Intel Briefing. What happened, why it matters to you, and the angle to take. Four outlets running the same story? One line. Parteloa. Know your markets. Move first."
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "id": "EP05",
       "slug": "the-double-agent",
