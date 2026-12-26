@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-26",
+      "id": "EP07",
+      "slug": "the-overdue-target",
+      "title": "The Overdue Target",
+      "market": "Flat market",
+      "summary": "Hollis calls every customer on the list, starting with A. By midnight he's still on the Bs.",
+      "point": "Parteloa takes the time since each customer last bought and measures it against that customer's own buying interval, so you can see who's overdue, market by market. It's never a number somebody picked.",
+      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/4ec5666b-2b31-45e2-b88c-69fcb9c4b9e8.mp4",
+      "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3AsdqcCRWj6XN6oyvbkbK2GiylV/39d08db3-d6a3-407a-b9c1-adb018a0c8d9.jpg",
+      "duration": 45,
+      "transcript": [
+        {
+          "who": "Hollis",
+          "text": "Everyone on the list. Starting with A. Still on the Bs."
+        },
+        {
+          "who": "The Handler",
+          "text": "Rookie mistake. Pulling up the intel. Your sales history knows who's due. Measured against each customer's own buying pattern."
+        },
+        {
+          "who": "Hollis",
+          "text": "Right customer. Right time."
+        },
+        {
+          "who": "Narrator",
+          "text": "Overdue, measured against each customer's own buying interval. Not a number somebody made up. Parteloa. Know your markets. Move first."
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "id": "EP06",
       "slug": "the-dead-drop",
